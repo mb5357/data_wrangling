@@ -14,7 +14,7 @@ Read in the litters dataset
 
 ```{r}
 
-litters_df = read.csv("./data_import_examples/FAS_litters.csv")
+litters_df = read_csv("./data_import_examples/FAS_litters.csv")
 litters_df = janitor::clean_names(litters_df)
 
 ```
@@ -43,5 +43,14 @@ tail(litters_df)
 skimr::skim(litters_df)
 
 ```
+
+## Options to read csv
+
+check out ?read_csv() for more information
+
+
+
+
+
 
 
